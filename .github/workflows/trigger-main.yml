@@ -6,7 +6,4 @@ on:
 jobs:
   main:
     uses: ./.github/workflows/main.yml
-    with:
-      kosli_host: https://app.kosli.com
-    secrets:
-      kosli_api_token: ${{ secrets.KOSLI_API_TOKEN_PROD }}
+    secrets: inherit
